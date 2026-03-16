@@ -1,0 +1,9 @@
+*.bin
+*.exe
+*.pdb
+*.a
+*.tmp
+*.temp
+*.o
+*.obj
+stratec-internship-software-challenge.zip
